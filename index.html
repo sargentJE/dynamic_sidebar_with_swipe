@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Website</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="prefetch" href="nav.html" as="fetch" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <button id="sidebarToggle" class="toggle-btn" aria-controls="sidebar" aria-expanded="false">☰ Menu</button>
+    <h1 class="site-title">My Website</h1>
+  </header>
+
+  <div id="backdrop" class="backdrop" hidden></div>
+
+  <aside id="sidebar" class="sidebar" aria-labelledby="menu-heading">
+    <noscript>
+      <nav aria-labelledby="menu-heading">
+        <h2 id="menu-heading" class="visually-hidden">Main menu</h2>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </noscript>
+  </aside>
+
+  <main id="main" class="main" tabindex="-1">
+    <h2>Welcome</h2>
+    <p>This is the homepage content.</p>
+  </main>
+
+  <script type="module" src="js/sidebar.js" defer></script>
+</body>
+</html>
